@@ -1,0 +1,16 @@
+# 의존성 패키지 (필수)
+node_modules/
+
+# 환경 변수 파일 (필수)
+.env
+
+# 설정 파일 (config.json 등에 민감 정보가 있다면 포함)
+config/
+
+# 로그 파일
+*.log
+npm-debug.log*
+
+# 운영체제(OS) 자동 생성 파일
+.DS_Store
+Thumbs.db
