@@ -5,8 +5,9 @@ const path = require('path');
 const session = require('express-session');
 const nunjucks = require('nunjucks');
 const dotenv = require('dotenv');
-
+// process.env.COOKIE_SECRET 없음
 dotenv.config(); // process.env
+// process.env.COOKIE_SECRET 있음
 const pageRouter = require('./routes/page');
 
 const app = express();
@@ -44,3 +45,7 @@ app.use((err, req, res, next) => {
     res.status(err.status || 500);
     res.render('error');
 })
+
+app.listen(app.get('port'), () => {
+    console.log(app.get('port'), '번 포트에서 대기 중');
+});
